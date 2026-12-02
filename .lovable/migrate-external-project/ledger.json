@@ -2,7 +2,7 @@
   "source": "code-archive",
   "source_name": "content-not-canvas-main.zip",
   "capabilities": [
-    {"capability":"application code and routes","source":"Uploaded React/TanStack archive","outcome":"BANKX sign-in, Explore, Discover, and Meridian screens are preserved with the Bankio visual direction","status":"verified","next_action":"None"},
+    {"capability":"application code and routes","source":"Uploaded React/TanStack archive","outcome":"BANKX sign-in, Explore, Discover, and Meridian screens are preserved with the Finbest visual direction","status":"verified","next_action":"None"},
     {"capability":"database schema","source":"Archive inspection","outcome":"No database schema or provider detected","status":"not_present","next_action":"None"},
     {"capability":"application records","source":"Static data in src/lib/bankx-data.ts","outcome":"Use the included illustrative sample data; there is no record export to import","status":"preserved_demo_data","next_action":"None unless the user later supplies a real data source"},
     {"capability":"authentication and identities","source":"Sign-in route and app source inspection","outcome":"Sign-in is simulated and navigates to the dashboard; no real authentication or user export exists","status":"preserved_mock","next_action":"None for this theme-only request"},
@@ -13,6 +13,6 @@
     {"capability":"webhooks and schedules","source":"Routes and source inspection","outcome":"No webhook handlers, cron jobs, or scheduled tasks detected","status":"not_present","next_action":"None"},
     {"capability":"secrets","source":"Archive inspection","outcome":"No required environment variables or secret-backed integrations detected","status":"not_present","next_action":"None"},
     {"capability":"cutover","source":"Theme-only conversion","outcome":"No production services or data stores to cut over","status":"not_applicable","next_action":"None"},
-    {"capability":"verification","source":"Current project preview","outcome":"Build and route test passed; simulated sign-in, question flow, Meridian view, and mobile dashboard were exercised without browser errors or horizontal overflow","status":"verified","next_action":"None"}
+    {"capability":"verification","source":"Current project preview","outcome":"Build and route test passed; simulated sign-in, question flow, Meridian chart, and 544px sign-in layout were exercised without browser errors or horizontal overflow","status":"verified","next_action":"None"}
   ]
 }

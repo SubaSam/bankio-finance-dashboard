@@ -56,10 +56,10 @@ function Login() {
     <div className="grid min-h-screen bg-background lg:grid-cols-[1.15fr_1fr]">
       <section className="relative hidden overflow-hidden border-r border-border bg-sidebar lg:block">
         <div className="absolute inset-0 bg-grid" />
-        <div className="absolute inset-0 bg-aurora" />
+        <div className="absolute inset-0 bg-hero" />
         <NetworkBg />
-        <div className="relative flex h-full flex-col justify-between p-12">
-          <Logo />
+        <div className="relative flex h-full flex-col justify-between p-12 text-sidebar-foreground">
+          <Logo inverse />
           <div className="max-w-lg">
             <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
               <Network className="size-3.5" /> Enterprise knowledge fabric
@@ -67,16 +67,16 @@ function Login() {
             <h1 className="mt-6 font-display text-5xl font-semibold leading-[1.05] tracking-tight">
               Personalised Knowledge <span className="text-signal">Consumption Pathways</span>
             </h1>
-            <p className="mt-5 text-lg text-muted-foreground">
+            <p className="mt-5 text-lg text-sidebar-foreground/75">
               One connected view of the bank's domains, applications and operational evidence — shaped around your role.
             </p>
             <div className="mt-10 grid grid-cols-3 gap-4">
               {[["10","Bank domains"],["4","Live sources"],["86%","Retail coverage"]].map(([v,l])=>(
-                <div key={l} className="glass rounded-2xl p-4"><div className="font-display text-2xl font-semibold">{v}</div><div className="text-xs text-muted-foreground">{l}</div></div>
+                <div key={l} className="glass rounded-2xl p-4 text-card-foreground"><div className="font-display text-2xl font-semibold">{v}</div><div className="text-xs text-muted-foreground">{l}</div></div>
               ))}
             </div>
           </div>
-          <p className="text-xs text-muted-foreground">© BANKX · Internal use only</p>
+          <p className="text-xs text-sidebar-foreground/65">© BANKX · Internal use only</p>
         </div>
       </section>
 

@@ -15,14 +15,14 @@ export function LogoMark({ className = "size-9" }: { className?: string }) {
   );
 }
 
-export function Logo({ compact = false }: { compact?: boolean }) {
+export function Logo({ compact = false, inverse = false }: { compact?: boolean; inverse?: boolean }) {
   return (
     <div className="flex items-center gap-3">
       <LogoMark />
       {!compact && (
         <div className="leading-tight">
-          <div className="font-display text-lg font-bold tracking-tight">BANK<span className="text-signal">X</span></div>
-          <div className="text-[10px] font-medium uppercase tracking-[0.22em] text-muted-foreground">Connected Intelligence</div>
+          <div className={`font-display text-lg font-bold tracking-tight ${inverse ? "text-sidebar-foreground" : "text-foreground"}`}>BANK<span className="text-signal">X</span></div>
+          <div className={`text-[10px] font-medium uppercase tracking-[0.22em] ${inverse ? "text-sidebar-foreground/65" : "text-muted-foreground"}`}>Connected Intelligence</div>
         </div>
       )}
     </div>

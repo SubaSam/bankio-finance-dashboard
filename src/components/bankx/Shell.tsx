@@ -41,31 +41,31 @@ export function Shell({ children }: { children: ReactNode }) {
 
   return (
     <div className="flex min-h-screen w-full bg-background bg-aurora">
-      <aside className={cn("sticky top-0 hidden h-screen shrink-0 flex-col border-r border-sidebar-border bg-sidebar/80 backdrop-blur-xl transition-all md:flex", collapsed ? "w-[76px]" : "w-64")}>
-        <div className="flex h-16 items-center px-4">{collapsed ? <LogoMark /> : <Logo />}</div>
+      <aside className={cn("sticky top-0 hidden h-screen shrink-0 flex-col border-r border-sidebar-border bg-sidebar/80 text-sidebar-foreground backdrop-blur-xl transition-all md:flex", collapsed ? "w-[76px]" : "w-64")}>
+        <div className="flex h-16 items-center px-4">{collapsed ? <LogoMark /> : <Logo inverse />}</div>
         <nav className="flex-1 space-y-1 px-3 py-4" aria-label="Main">
-          {!collapsed && <p className="px-3 pb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">Pathways</p>}
+          {!collapsed && <p className="px-3 pb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-sidebar-foreground/65">Pathways</p>}
           {NAV.map((n) => {
             const active = path.startsWith(n.to);
             return (
               <Link key={n.to} to={n.to} title={n.label}
                 className={cn("group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition-colors",
-                  active ? "bg-sidebar-accent text-foreground shadow-glow" : "text-sidebar-foreground/75 hover:bg-sidebar-accent/60 hover:text-foreground")}>
+                  active ? "bg-sidebar-accent text-sidebar-accent-foreground shadow-glow" : "text-sidebar-foreground/75 hover:bg-sidebar-accent/60 hover:text-sidebar-accent-foreground")}>
                 <n.icon className={cn("size-[18px] shrink-0", active && "text-primary")} />
                 {!collapsed && <span className="truncate">{n.label}</span>}
               </Link>
             );
           })}
-          {!collapsed && <p className="px-3 pb-2 pt-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">Coming soon</p>}
+          {!collapsed && <p className="px-3 pb-2 pt-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-sidebar-foreground/65">Coming soon</p>}
           {FUTURE.map((f) => (
             <div key={f.label} aria-disabled="true" title={`${f.label} — coming soon`}
-              className="flex cursor-not-allowed items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-muted-foreground/50">
+              className="flex cursor-not-allowed items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-sidebar-foreground/45">
               <f.icon className="size-[18px] shrink-0" />
               {!collapsed && <span className="truncate">{f.label}</span>}
             </div>
           ))}
         </nav>
-        <button onClick={() => setCollapsed((c) => !c)} className="m-3 flex items-center gap-2 rounded-xl px-3 py-2 text-xs text-muted-foreground hover:bg-sidebar-accent hover:text-foreground"
+        <button onClick={() => setCollapsed((c) => !c)} className="m-3 flex items-center gap-2 rounded-xl px-3 py-2 text-xs text-sidebar-foreground/75 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
           aria-label={collapsed ? "Expand navigation" : "Collapse navigation"}>
           {collapsed ? <PanelLeftOpen className="size-4" /> : <><PanelLeftClose className="size-4" /> Collapse</>}
         </button>

@@ -167,7 +167,7 @@ function SectionContent({ area, areaName, sub, isFollowing, onFollow }: { area: 
 
   return (
     <div>
-      <div className="relative border-b border-border bg-sidebar p-6 md:p-8">
+      <div className="relative border-b border-sidebar-border bg-sidebar p-6 text-sidebar-foreground md:p-8">
         <div className="absolute inset-0 bg-grid opacity-60" />
         <div className="relative">
           <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">{areaName}</p>
@@ -180,7 +180,7 @@ function SectionContent({ area, areaName, sub, isFollowing, onFollow }: { area: 
               </div>
             )}
           </div>
-          <div className="mt-6 rounded-2xl border border-border bg-background/50 p-4">
+          <div className="mt-6 rounded-2xl border border-border bg-card p-4">
             {isHealthSummary ? (<><p className="mb-2 text-xs text-muted-foreground">13-week trend · health index vs component scores</p><HealthTrend /></>) : <ArchitectureMap highlight={highlight} />}
           </div>
         </div>
