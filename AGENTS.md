@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep BANKX on the existing TanStack Start file routes and static demo model; centralize visual restyling in semantic global tokens so route behavior stays consistent.
